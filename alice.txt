@@ -1,0 +1,3 @@
+Hi,
+This is Rithwik,
+By adding this text alice.txt will be considered as modified.
